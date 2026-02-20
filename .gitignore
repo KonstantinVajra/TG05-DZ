@@ -1,0 +1,17 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Конфиг с токенами
+config.py
+
+# IDE
+.idea/
+.vscode/
+
+# Логи
+*.log
